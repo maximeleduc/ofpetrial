@@ -49,4 +49,5 @@ VignetteBuilder: knitr
 Depends: 
     R (>= 4.1.0)
 Suggests: 
-    knitr
+    knitr,
+    testthat (>= 3.0.0)
